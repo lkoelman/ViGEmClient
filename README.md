@@ -24,6 +24,46 @@ The `ViGEmClient` provides a small library exposing a simple API for creating an
 
 - Visual Studio **2019** ([Community Edition](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=16) is just fine)
   - When linking statically, make sure to also link against `setupapi.lib`
+- CMake 3.20 or newer if you want to use the CMake build
+
+### Build the library with CMake
+
+```powershell
+cmake -S . -B build -A x64
+cmake --build build --config Release --target ViGEmClient -- /m
+```
+
+The static library will be produced in `build/Release/ViGEmClient.lib`.
+
+### Build the keyboard example
+
+The `KeyboardAsGamepadExample` executable is optional and disabled by default. Enable it explicitly when configuring CMake:
+
+```powershell
+cmake -S . -B build -A x64 -DViGEmClient_BUILD_EXAMPLES=ON
+cmake --build build --config Release --target KeyboardAsGamepadExample -- /m
+```
+
+The example executable will be produced in `build/examples/Release/KeyboardAsGamepadExample.exe`.
+
+### Run the keyboard example
+
+**ViGEmBus must be installed before you run the example.** The sample registers a virtual Xbox 360 controller through the bus driver, so it will fail at startup if the driver is missing or incompatible.
+
+Run the example from PowerShell:
+
+```powershell
+.\build\examples\Release\KeyboardAsGamepadExample.exe
+```
+
+At startup the tool prints the keyboard mapping:
+
+- `W/A/S/D` -> left stick
+- Arrow keys -> right stick
+- Numpad `8/4/6/2` -> north/west/east/south face buttons (`Y/X/B/A`)
+- `Esc` or `Ctrl+C` -> exit
+
+The example writes diagnostic output to `KeyboardAsGamepadExample.log` next to the executable to help diagnose startup or runtime failures.
 
 ## Contribute
 

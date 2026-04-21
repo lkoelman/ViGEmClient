@@ -6,6 +6,7 @@ include(GNUInstallDirs)
 set(VIGEM_INC_DIR ${CMAKE_INSTALL_INCLUDEDIR})
 
 option(ViGEmClient_DLL "Generate a dynamic library instead of a static library" OFF)
+option(ViGEmClient_BUILD_EXAMPLES "Build example applications" OFF)
 
 set(VIGEM_HEADERS
     ${CMAKE_CURRENT_SOURCE_DIR}/include/ViGEm/km/BusShared.h
@@ -38,6 +39,10 @@ add_library(ViGEmClient STATIC
 )
 setup_include_directories(ViGEmClient)
 add_library(ViGEmClient::ViGEmClient ALIAS ViGEmClient)
+
+if (ViGEmClient_BUILD_EXAMPLES)
+    add_subdirectory(examples)
+endif()
 
 # Setup dynamic library if requested and set output name to ViGEmClient.dll
 if (ViGEmClient_DLL)
