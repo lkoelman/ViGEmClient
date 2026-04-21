@@ -2,14 +2,13 @@
 
 C/C++ developer SDK for communication with [`ViGEmBus`](https://github.com/nefarius/ViGEmBus).
 
-[![Build status](https://ci.appveyor.com/api/projects/status/k806d3m2egjr0j56?svg=true)](https://ci.appveyor.com/project/nefarius/vigemclient) [![Discord](https://img.shields.io/discord/346756263763378176.svg)](https://discord.nefarius.at)
+[![Build status](https://ci.appveyor.com/api/projects/status/k806d3m2egjr0j56?svg=true)](https://ci.appveyor.com/project/nefarius/vigemclient)
 
 ---
 
-## 🧟 THIS PROJECT HAS BEEN RETIRED 🧟
+## 🧟 FORK: ORIGINAL PROJECT HAS BEEN RETIRED 🧟
 
-Users of this software are encouraged to [read the end-of-life statement](https://docs.nefarius.at/projects/ViGEm/End-of-Life/). So long, cheers 🖖
-
+Original project https://github.com/nefarius/ViGEmBus was retired in November 2023. This is an unofficial fork that's heavily vibe coded.
 ---
 
 ## About
@@ -22,7 +21,7 @@ The `ViGEmClient` provides a small library exposing a simple API for creating an
 
 ### Prerequisites
 
-- Visual Studio **2019** ([Community Edition](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=16) is just fine)
+- Visual Studio **2019** or newer ([Community Edition](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=16) is just fine)
   - When linking statically, make sure to also link against `setupapi.lib`
 - CMake 3.20 or newer if you want to use the CMake build
 
