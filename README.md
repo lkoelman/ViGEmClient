@@ -8,8 +8,7 @@ C/C++ developer SDK for communication with [`ViGEmBus`](https://github.com/nefar
 
 ## 🧟 FORK: ORIGINAL PROJECT HAS BEEN RETIRED 🧟
 
-Original project https://github.com/nefarius/ViGEmBus was retired in November 2023. This is an unofficial fork that's heavily vibe coded.
----
+Original project https://github.com/nefarius/ViGEmBus was retired in November 2023. This is an unofficial fork maintained using coding agents.
 
 ## About
 
